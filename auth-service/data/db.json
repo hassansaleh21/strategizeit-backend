@@ -1,0 +1,13 @@
+{
+  "credentials": [
+    {
+      "id": "e9e4946c-2345-435b-a482-d4bf560f0790",
+      "userId": "fb1338d0-c080-42d0-8618-9a8c68303cac",
+      "orgId": null,
+      "email": "superadmin@platform.local",
+      "passwordHash": "$2a$10$VO3fS1KQ9AwyeIzuL907O.e/hqg2cNxiyY52QOS9s0QoT3CUkmbSq",
+      "isSuperAdmin": true,
+      "createdAt": "2026-07-08T09:20:16.018Z"
+    }
+  ]
+}

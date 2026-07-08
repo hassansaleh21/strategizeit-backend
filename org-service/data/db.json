@@ -1,0 +1,37 @@
+{
+  "organizations": [
+    {
+      "id": "e9564820-d1eb-4c8e-a960-4e360173b5d8",
+      "name": "Acme Inc",
+      "slug": "acme-1783502425156",
+      "isActive": false,
+      "createdAt": "2026-07-08T09:20:25.398Z",
+      "updatedAt": "2026-07-08T09:20:25.491Z"
+    }
+  ],
+  "users": [],
+  "groups": [],
+  "groupMembers": [],
+  "roles": [],
+  "events": [
+    {
+      "id": "eae57dfa-d452-4bfe-8616-17165bda7c49",
+      "type": "org.created",
+      "payload": {
+        "orgId": "e9564820-d1eb-4c8e-a960-4e360173b5d8",
+        "slug": "acme-1783502425156",
+        "name": "Acme Inc"
+      },
+      "createdAt": "2026-07-08T09:20:25.400Z"
+    },
+    {
+      "id": "83a76c84-34bb-4821-b9fe-6e362c380a58",
+      "type": "org.deactivated",
+      "payload": {
+        "orgId": "e9564820-d1eb-4c8e-a960-4e360173b5d8",
+        "slug": "acme-1783502425156"
+      },
+      "createdAt": "2026-07-08T09:20:25.493Z"
+    }
+  ]
+}

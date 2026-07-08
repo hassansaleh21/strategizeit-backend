@@ -1,0 +1,15 @@
+{
+  "name": "multi-tenant-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "api-gateway + auth-service + org-service monorepo",
+  "scripts": {
+    "install:all": "npm install --prefix auth-service && npm install --prefix org-service && npm install --prefix api-gateway && npm install --prefix .",
+    "dev": "concurrently -n auth,org,gateway -c blue,green,magenta \"npm run dev --prefix auth-service\" \"npm run dev --prefix org-service\" \"npm run dev --prefix api-gateway\"",
+    "start": "concurrently -n auth,org,gateway -c blue,green,magenta \"npm start --prefix auth-service\" \"npm start --prefix org-service\" \"npm start --prefix api-gateway\"",
+    "smoke-test": "node smoke-test.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
